@@ -65,6 +65,12 @@ crewvine similar <id>
 crewvine mcp        # local read-only MCP over stdio
 ```
 
+## Try it on Glama
+
+[![Crewvine on Glama](https://glama.ai/mcp/connectors/com.crewvineai/crewvine/badges/score.svg)](https://glama.ai/mcp/connectors/com.crewvineai/crewvine)
+
+On the [Glama listing](https://glama.ai/mcp/connectors/com.crewvineai/crewvine) you can browse every tool, check the quality score and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector) before connecting it to your own client.
+
 ## Try these prompts
 
 - “Find 5 remote product manager jobs posted this week that pay at least $150k. Include the source and the apply link.”
