@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crewvine": {
+      "command": "npx",
+      "args": ["-y", "crewvineai", "mcp"]
+    }
+  }
+}

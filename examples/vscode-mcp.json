@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "crewvine": {
+      "type": "http",
+      "url": "https://crewvineai.com/mcp"
+    }
+  }
+}
