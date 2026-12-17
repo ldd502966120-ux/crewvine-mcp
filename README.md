@@ -1,3 +1,5 @@
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Português](README.pt-BR.md)
+
 # Crewvine — job search for AI assistants
 
 Search **300,000+ current jobs in 185 countries** from Claude, ChatGPT, Cursor, Codex or any MCP client. Public search is **free and needs no login**.
@@ -94,13 +96,15 @@ Without signing in, the server exposes three tools. Most work goes through `jobs
 
 `account` returns plan details and the full input schema of any action. `job_detail` renders a posting inside clients that support MCP widgets.
 
-After OAuth sign-in (you approve every permission in your browser): match jobs to your résumé, draft and tailor résumés, prepare applications for your review, track applications, job alerts and messages. Crewvine never submits anything without the account owner's confirmation on a review page.
+After OAuth sign-in (you approve every permission in your browser): match jobs to your résumé, draft and tailor résumés, prepare applications for your review, track applications, job alerts and messages. Crewvine never submits anything without the account owner's confirmation on a review page. For external applications, you submit on the employer’s site.
 
 ## Limits
 
-Anonymous use: 60 units per minute and 2,000 per day per client. Signed-in accounts get 20,000 per day. Each search or job ID counts as one unit. On HTTP 429, wait for `Retry-After`.
+Anonymous use: 100 units per minute and 2,000 per day per client. Signed-in accounts get 20,000 per day. Each search or job ID counts as one unit. On HTTP 429, wait for `Retry-After`.
 
 ## Data and licence
+
+[Monthly research and CSV downloads](data/)
 
 Public data reports published by Crewvine are licensed under CC BY 4.0. Please cite them as “Source: Crewvine (crewvineai.com)”. Job postings belong to their employers; always check the original posting before applying.
 
