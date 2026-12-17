@@ -6,6 +6,7 @@ Search **300,000+ current jobs in 185 countries** from Claude, ChatGPT, Cursor, 
 - CLI: [`crewvineai`](https://www.npmjs.com/package/crewvineai) on npm
 - REST API: [OpenAPI](https://crewvineai.com/openapi.json) · [llms.txt](https://crewvineai.com/llms.txt)
 - Website: [crewvineai.com](https://crewvineai.com/en) · [Setup guide for every AI app](https://crewvineai.com/en/ai)
+- [Install Crewvine Quick Apply for Chrome](https://chromewebstore.google.com/detail/akhkeoiccomppdmddkbcahijmcbmhkid) to fill out Lever and Greenhouse forms.
 - Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/) as `com.crewvineai/crewvine` and on [Glama](https://glama.ai/mcp/connectors/com.crewvineai/crewvine)
 
 Jobs come from employers' own careers sites and public applicant tracking systems (Greenhouse, Lever, Ashby, Workable and others). Every result links to the original posting and the employer's apply page.
